@@ -12,11 +12,11 @@ void PauseScene::init(GameContext& context, Renderer& renderer){
 }
 
 void PauseScene::update(float deltaTime, GameContext& context){
-    if(context.input.wasKeyPressed(Key::P)){
+    if(context.input.wasKeyPressed(Key::P) || context.input.wasButtonPressed(ControllerButton::Options)){
         context.audio.resumeMusic();
         context.scenes.popScene();
     }
-    if(context.input.wasKeyPressed(Key::Escape)){
+    if(context.input.wasKeyPressed(Key::Escape) || context.input.wasButtonPressed(ControllerButton::Share)){
         context.scenes.changeScene(std::make_unique<MainMenu>());
     }
 }

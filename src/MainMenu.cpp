@@ -3,7 +3,7 @@
 void MainMenu::init(GameContext& context, Renderer& renderer){
     context.audio.stopMusic();
 
-    Font titleFont("assets/pong_font.ttf", 96);
+    Font titleFont("assets/pong_font.ttf", 300);
     Font promptFont("assets/pong_font.ttf", 28);
 
     std::string titleText = "TETRIS";
@@ -66,10 +66,10 @@ void MainMenu::init(GameContext& context, Renderer& renderer){
 }
 
 void MainMenu::update(float deltaTime, GameContext& context){
-    if(context.input.wasKeyPressed(Key::Space)){
+    if(context.input.wasKeyPressed(Key::Space) || context.input.wasButtonPressed(ControllerButton::Options)){
         context.scenes.changeScene(std::make_unique<Tetris>());
     }
-    if(context.input.wasKeyPressed(Key::Escape)){
+    if(context.input.wasKeyPressed(Key::Escape) || context.input.wasButtonPressed(ControllerButton::Share)){
         context.input.setQuit(true);
     }
 }

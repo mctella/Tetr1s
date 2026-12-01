@@ -8,7 +8,7 @@ using namespace TetrisConst;
 
 int main(int argc, char* argv[]){
     char title[] = "Tetris";
-    Engine engine(SDL_INIT_VIDEO | SDL_INIT_TIMER | SDL_INIT_AUDIO, SCREEN_WIDTH, SCREEN_HEIGHT, title);
+    Engine engine(SDL_INIT_VIDEO | SDL_INIT_TIMER | SDL_INIT_AUDIO | SDL_INIT_GAMECONTROLLER, SCREEN_WIDTH, SCREEN_HEIGHT, title);
     engine.setFPS(240.0);
     engine.setCursor(false);
 
