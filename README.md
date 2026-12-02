@@ -1,6 +1,6 @@
 ## Tetris
 
-#Tetris - T1tanEngine
+# Tetris - T1tanEngine
 
 A C++ Tetris clone built on **[T1tanEngine](https://github.com/mctella/T1tanEngine)**, exercising grid-based state management, timed piece drops, and custom audio/visual assets.
 
