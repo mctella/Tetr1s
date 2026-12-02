@@ -1,6 +1,6 @@
 # Tetris
 
-A C++ Tetris clone built on **[T1tanEngine](https://github.com/mctella/T1tanEngine)**, exercising grid-based state management, timed piece drops, and custom audio/visual assets.
+A C++ Tetris clone built on `T1tanEngine`, exercising grid-based state management, timed piece drops, and custom audio/visual assets.
 
 ![Tetris Gameplay](https://github.com/user-attachments/assets/25864f62-7a17-450f-842b-59e53f16fd50)
 
@@ -21,7 +21,7 @@ A C++ Tetris clone built on **[T1tanEngine](https://github.com/mctella/T1tanEngi
 ## Prerequisites
 - C++17 compiler
 - SDL2 & SDL2_ttf
-- **[T1tanEngine](https://github.com/mctella/T1tanEngine)**
+- `T1tanEngine` static library (`libT1tanEngine.a`)
 
 ### Build
 ```bash
