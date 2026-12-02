@@ -23,7 +23,7 @@ A C++ Tetris clone built on **[T1tanEngine](https://github.com/mctella/T1tanEngi
 ## Prerequisites
 - C++17 compiler
 - SDL2 & SDL2_ttf
-- **[T1tanEngine](https://github.com/mctella/T1tanEngine)
+- **[T1tanEngine](https://github.com/mctella/T1tanEngine)**
 
 ### Build
 ```bash
