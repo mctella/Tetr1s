@@ -1,4 +1,4 @@
-##Tetris
+## Tetris
 
 #Tetris - T1tanEngine
 
@@ -19,3 +19,13 @@ A C++ Tetris clone built on **[T1tanEngine](https://github.com/mctella/T1tanEngi
 - | G / Triangle | Hold |
 - | P / Options | Pause |
 - | Esc / Share | Quit |
+
+## Prerequisites
+- C++17 compiler
+- SDL2 & SDL2_ttf
+- **[T1tanEngine](https://github.com/mctella/T1tanEngine)
+
+### Build
+```bash
+cmake -S . -B build
+cmake --build build
